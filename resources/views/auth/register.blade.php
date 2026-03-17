@@ -20,10 +20,10 @@
 
         <!-- validation errors -->
         @if ($errors->any())
-        <div class="px-4 bg-red-100 rounded mt-2">
+        <div class="py-1 bg-red-100 rounded mt-8">
             <ul>
                 @foreach ($errors->all() as $error)
-                <li class="my-2 text-red-500">{{ $error }}</li>
+                <li class="mb-1 text-red-500">{{ $error }}</li>
                 @endforeach
             </ul>
         </div>
